@@ -1,0 +1,42 @@
+# 系统/编辑器
+.DS_Store
+.vscode/
+.idea/
+*.log
+
+# 依赖与缓存
+node_modules/
+.codebuddy/skills/page-deploy/node_modules/
+
+# 大型原始素材（仅本地保留）
+*.mp4
+*.m4s
+*.gif
+generated-images/
+2026-06-24-08-52-05/
+
+# 散落在根目录的原始图（已挑选后放入 dist/assets/）
+/企业微信*.png
+/A_high_quality_sports_photo_*.png
+/ScreenShot_*.png
+/canvas.png
+/cluo.png
+/mubapei.png
+/soccer.png
+/shoot.png
+/share.png
+/share_v1.png
+/haaland_bun_*.jpg
+/haaland_ch0*_*.jpg
+/haaland_ch0*_*.webp
+/haaland_ch0*_*.png
+/haaland_figure_cartoon.png
+/haaland_star_ball.png
+/haaland_hero_bg.jpg
+/haaland_zen.gif
+/mbappe_figure_cartoon.png
+/ronaldo_figure_cartoon.png
+/walovi_*.jpg
+/walovi_*.gif
+/walovi_*.png
+/hero_kick.mp4
